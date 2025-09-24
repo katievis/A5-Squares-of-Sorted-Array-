@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/katie/A5-Squares-of-Sorted-Array-/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\squares.dir\\main.cpp.obj -c C:\\Users\\katie\\A5-Squares-of-Sorted-Array-\\main.cpp",
+  "file": "C:/Users/katie/A5-Squares-of-Sorted-Array-/main.cpp",
+  "output": "CMakeFiles/squares.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/katie/A5-Squares-of-Sorted-Array-/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\squares.dir\\squares.cpp.obj -c C:\\Users\\katie\\A5-Squares-of-Sorted-Array-\\squares.cpp",
+  "file": "C:/Users/katie/A5-Squares-of-Sorted-Array-/squares.cpp",
+  "output": "CMakeFiles/squares.dir/squares.cpp.obj"
+}
+]
